@@ -1,0 +1,11 @@
+name = "cyber-ai-api"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[ai]
+binding = "AI"
+
+# Optional: uncomment and bind a Cloudflare KV namespace for distributed rate limiting across isolates.
+# [[kv_namespaces]]
+# binding = "RATE_LIMIT_KV"
+# id = "YOUR_KV_NAMESPACE_ID"

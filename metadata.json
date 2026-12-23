@@ -1,0 +1,6 @@
+{
+  "name": "Cyber AI",
+  "description": "Cybersecurity learning, research, and defensive engineering assistant with Google/GitHub auth, persistent Supabase conversations, and Gemma 4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
